@@ -29,5 +29,3 @@
 ---
 
  · [Início](#unb)
-
-Material revisado em 12/2016 com auxílio de ferramentas de IA.
