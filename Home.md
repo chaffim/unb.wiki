@@ -11,8 +11,8 @@
 
 ---
 
-
-### Repositórios das disciplinas ministradas na UnB | FCTE (alguns em construção/reformulação):
+### Repositórios das disciplinas ministradas pelo docente na UnB | FCTE
+ (alguns em construção/reformulação):
 
  - [VMAC - Visão de Máquina e Aprendizagem Computacional](https://github.com/chaffim/VMAC)
 
@@ -28,4 +28,10 @@
 
 ---
 
+[SIGAA - Disciplinas do Docente](https://sigaa.unb.br/sigaa/public/docente/disciplinas.jsf?siape=1901903) | [Disciplinas optativas da Engenharia Eletrônica](https://eletronica.unb.br/disciplinas-optativas-da-eletronica/)
+
  · [Início](#unb)
+
+---
+
+Prof. Marcus Chaffim - [GitHub](https://github.com/chaffim/unb) 
