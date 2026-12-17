@@ -30,7 +30,7 @@
 
 ---
 
-[SIGAA - Disciplinas do Docente](https://sigaa.unb.br/sigaa/public/docente/disciplinas.jsf?siape=1901903) | [Disciplinas optativas da Engenharia Eletrônica](https://eletronica.unb.br/disciplinas-optativas-da-eletronica/)
+[Disciplinas Optativas da Engenharia Eletrônica](https://eletronica.unb.br/disciplinas-optativas-da-eletronica/) | [SIGAA - Disciplinas ministradas](https://sigaa.unb.br/sigaa/public/docente/disciplinas.jsf?siape=1901903)
 
  · Prof. Marcus Chaffim - [GitHub](https://github.com/chaffim/unb) 
 
