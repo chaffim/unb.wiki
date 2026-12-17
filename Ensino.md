@@ -15,7 +15,7 @@
 
 ---
 
-# Ensino — Disciplinas
+# Ensino — Disciplinas Ministradas 
 
 > **Navegação por Período:**    
 > · [[ 2027 ](#bloco-2027)]    
