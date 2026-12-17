@@ -3,19 +3,31 @@
 
 ---
 
-###  [UnB](https://www.unb.br/) | [FCTE](https://fcte.unb.br/) | [Engenharia Eletrônica](https://eletronica.unb.br/) 
+###  Prof. Dr. Marcus Chaffim 
+>
+>[GitHub](https://github.com/chaffim/unb/) [Wiki](https://github.com/chaffim/unb/wiki) | [Lattes](http://lattes.cnpq.br/1524924375222848) | [ORCID](https://orcid.org/0000-0001-5876-9910) | [SIGAA](https://sigaa.unb.br/sigaa/public/docente/portal.jsf?siape=1901903)
+>> 
+>> Google Acadêmico -- [Prof. Marcus Chaffim](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)   
+>> LinkedIn -- [Marcus Chaffim](https://www.linkedin.com/in/chaffim/?locale=en-US)   
+>> Linktree -- [Marcus Chaffim (demais links)](https://linktr.ee/chaffim)
+>
+> [UnB](https://www.unb.br/) | [FCTE](https://fcte.unb.br/) | [Engenharia Eletrônica](https://eletronica.unb.br/) 
 
 ---
 
 # Orientações Acadêmicas, Dissertações e Teses
 
-## Prof. Marcus Chaffim 
-
-[GitHub](https://github.com/chaffim/unb) | [ORCID](https://orcid.org/0000-0001-5876-9910) | [LinkedIn](https://www.linkedin.com/in/chaffim/?locale=en-US) | [Google Acadêmico](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR) | [Linktree](https://linktr.ee/chaffim)
-
----
-
-> **Navegação Rápida:** [[ Dissertações de Mestrado (PPGEB) ](#mestrado)] · [[ Orientações de Graduação (TCC e IC) ](#graduacao)] · [[ TCC — Orientação ](#tcc-orientacao)] · [[ TCC — Coorientação ](#tcc-coorientacao)] · [[ Iniciação Científica (IC) ](#iniciacao-cientifica)] · [[ Tese e Monografias ](#teses-proprias)]
+> **Navegação Rápida:**
+>
+> [[ Dissertações de Mestrado (PPGEB) ](#mestrado)]
+>
+> [[ Orientações de Graduação (TCC e IC) ](#graduacao)]
+>> 
+>> [[ TCC — Orientação ](#tcc-orientacao)]   
+>> [[ TCC — Coorientação ](#tcc-coorientacao)]  
+>> [[ Iniciação Científica (IC) ](#iniciacao-cientifica)] 
+>
+> [[ Tese e Monografias ](#teses-proprias)]
 
 ---
 
@@ -52,8 +64,8 @@
    Engenharia Eletrônica (FCTE/UnB) · Orientador: Costa, Marcus Vinícius Chaffim · Defesa: 25/02/2025 · Publicação BDM: 31/07/2026. [[TCC](https://bdm.unb.br/handle/10483/45280)]
 2. **Trindade, Rodrigo Ribeiro Lopes** (2024). *Estimação de frequência cardíaca e saturação de oxigênio a partir de segmentos de vídeo usando técnicas de processamento de imagem*.  
    Engenharia Eletrônica (FCTE/UnB) · Orientador: Costa, Marcus Vinícius Chaffim · Defesa: 20/09/2024 · Publicação BDM: 01/07/2026. [[TCC](https://bdm.unb.br/handle/10483/44777)]
-3. **Sousa, Thiago Martins de** (2024). Trabalho de Conclusão de Curso em Engenharia Eletrônica (FCTE/UnB).  
-   Orientador: Costa, Marcus Vinícius Chaffim · Conclusão (SIGAA): 16/09/2024. [[TCC](https://bdm.unb.br/browse?type=advisor&value=Costa%2C+Marcus+Vin%C3%ADcius+Chaffim)]
+3. **Sousa, Thiago Martins de** (2024). *Dispositivo Automatizado para Medição (...)* **[ *dispositivo biomédico para medição de parâmetro clínico em processo de registro de proteção intelectual* ].**  
+   Engenharia Eletrônica (FCTE/UnB) · Orientador: Costa, Marcus Vinícius Chaffim · Conclusão (SIGAA): 16/09/2024. [TCC]
 4. **Silva, Luísa Caroline Alves; Ramos, Manuella Cristina Panza** (2023). *Desenvolvimento de hardware de aquisição e processamento digital de sinais para estimação da saturação do oxigênio por meio de fotopletismografia*.  
    Engenharia Eletrônica (FCTE/UnB) · Orientador: Costa, Marcus Vinícius Chaffim · Defesa: 24/02/2023 · Publicação BDM: 21/09/2023. [[TCC](https://bdm.unb.br/handle/10483/36025)]
 5. **Souza, Alexandre dos Santos de** (2022). *Desenvolvimento de supervisórios web no âmbito de um estudo de caso de implementação de sistema SCADA Baseado em protocolo OPC UA*.  
@@ -113,9 +125,9 @@
 2. **Mendes, Davi de Alencar** (2021). *Codificação de Sinais Eletrofisiológicos Usando Codificadores de Vídeo*.  
    Iniciação Científica (Graduando em Engenharia Eletrônica — FCTE/UnB) · Orientador: Costa, Marcus Vinícius Chaffim · Início: 2020 · Apresentação: 27º Congresso de Iniciação Científica da UnB e 18º Congresso de Iniciação Científica do DF (27º CIC/UnB, 2021 — ID 39365). [[IC](https://www.conferencias.unb.br/index.php/iniciacaocientifica/27CICUnB18df/paper/view/39365)]
 3. **Ramos, Manuella Cristina Panza** (2021). *Implementação de Técnicas de Filtragem Digital para Hardware de Aquisição de Sinais de Fotopletismografia*.  
-   Iniciação Científica — PIBITI (Graduando em Engenharia Eletrônica — FCTE/UnB, CNPq) · Orientador: Costa, Marcus Vinícius Chaffim · Início: 2020 · Apresentação: 27º Congresso de Iniciação Científica da UnB e 18º Congresso de Iniciação Científica do DF (27º CIC/UnB, 2021) · **Indicação ao Prêmio de Melhor PIBITI**. [IC]
+   Iniciação Científica — PIBITI (Graduanda em Engenharia Eletrônica — FCTE/UnB, CNPq) · Orientador: Costa, Marcus Vinícius Chaffim · Início: 2020 · Apresentação: 27º Congresso de Iniciação Científica da UnB e 18º Congresso de Iniciação Científica do DF (27º CIC/UnB, 2021) · **Indicação ao Prêmio de Melhor PIBITI**. [IC]
 4. **Silva, Luísa Caroline Alves** (2021). *Desenvolvimento de Arquitetura em Hardware para Aquisição e Condicionamento de Sinais de Fotopletismografia*.  
-   Iniciação Científica — PIBITI (Graduando em Engenharia Eletrônica — FCTE/UnB) · Orientador: Costa, Marcus Vinícius Chaffim · Início: 2020 · Apresentação: 27º Congresso de Iniciação Científica da UnB e 18º Congresso de Iniciação Científica do DF (27º CIC/UnB, 2021) &middot; **Indicação ao Prêmio de Melhor PIBITI**. [IC]
+   Iniciação Científica — PIBITI (Graduanda em Engenharia Eletrônica — FCTE/UnB) · Orientador: Costa, Marcus Vinícius Chaffim · Início: 2020 · Apresentação: 27º Congresso de Iniciação Científica da UnB e 18º Congresso de Iniciação Científica do DF (27º CIC/UnB, 2021) &middot; **Indicação ao Prêmio de Melhor PIBITI**. [IC]
 
 <p align="right"><a href="#iniciacao-cientifica">↑ Início da Subseção</a> · <a href="#graduacao">↑ Início da Seção (Graduação)</a> · <a href="#unb">↑ Topo</a></p>
 
