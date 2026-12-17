@@ -1,5 +1,5 @@
 <a id="unb"></a>
-![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTEbw100px.png?raw=true)
+![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTE100px.png?raw=true)
 
 ---
 
