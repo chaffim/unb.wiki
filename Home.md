@@ -10,10 +10,9 @@
 >> Google Acadêmico -- [Prof. Marcus Chaffim](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)   
 >> LinkedIn -- [Marcus Chaffim](https://www.linkedin.com/in/chaffim/?locale=en-US)   
 >> Linktree -- [Marcus Chaffim (demais links)](https://linktr.ee/chaffim)
-
----
-
+>
 > [UnB](https://www.unb.br/) | [FCTE](https://fcte.unb.br/) | [Engenharia Eletrônica](https://eletronica.unb.br/) 
+
 ---
 
 ### Disciplinas ministradas na UnB | FCTE
