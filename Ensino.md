@@ -17,15 +17,40 @@
 
 # Ensino — Disciplinas
 
-
-> **Navegação por Período:** [[ 2026 ](#bloco-2026)] · [[ 2025 & 2024 ](#bloco-2025-2024)] · [[ 2023 & 2022 ](#bloco-2023-2022)] · [[ 2021 & 2020 ](#bloco-2021-2020)] · [[ 2019 & 2018 ](#bloco-2019-2018)] · [[ 2017 & 2016 ](#bloco-2017-2016)] · [[ 2015 & 2014 ](#bloco-2015-2014)] · [[ 2013 & 2012 ](#bloco-2013-2012)] · [[ 2009 & 2008 ](#bloco-2009-2008)]
+> **Navegação por Período:**    
+> · [[ 2027 ](#bloco-2027)]    
+> · [[ 2026 & 2025 & 2024 ](#bloco-2026-2024)] · [[ 2023 & 2022 ](#bloco-2023-2022)] · [[ 2021 & 2020 ](#bloco-2021-2020)] · [[ 2019 & 2018 ](#bloco-2019-2018)]   
+> · [[ 2017 & 2016 ](#bloco-2017-2016)] · [[ 2015 & 2014 ](#bloco-2015-2014)] · [[ 2013 & 2012 ](#bloco-2013-2012)] · [[ 2009 & 2008 ](#bloco-2009-2008)]
 
 ---
 
-<a id="bloco-2026"></a>
-## 2026
+<a id="bloco-2027"></a>
+## 2027
 
-[[ 2026/02 ](#2026-02)] · [[ 2026/01 ](#2026-01)]
+[[ 2027/01 ](#2027-01)]
+
+---
+
+<a id="2027-01"></a>
+### 2027/01
+
+**GRADUAÇÃO**
+* **FGA0261 - Tópicos Especiais em Eletrônica**
+  * *Tema:* **Visão de Máquina e Aprendizagem Computacional** ([VMAC](https://github.com/chaffim/VMAC))
+  * Carga horária: 60 h.
+  * **Local:** Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).
+* **FGA0069 - Prática de Circuitos Eletrônicos 1 ([PCE1](https://github.com/chaffim/PCE1))**
+  * Carga horária: 30 h (2 turmas).
+  * **Local:** Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).
+
+<p align="right"><a href="#bloco-2027">↑ Bloco 2027</a> · <a href="#unb">↑ Topo</a></p>
+
+---
+
+<a id="bloco-2026-2024"></a>
+## 2026 & 2025 & 2024
+
+[[ 2026/02 ](#2026-02)] · [[ 2026/01 ](#2026-01)] · [[ 2025/02 ](#2025-02)] · [[ 2025/01 ](#2025-01)] · [[ 2024/02 ](#2024-02)] · [[ 2024/01 ](#2024-01)]
 
 ---
 
@@ -41,7 +66,7 @@
   * Carga horária: 30 h (2 turmas).
   * **Local:** Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).
 
-<p align="right"><a href="#bloco-2026">↑ Bloco 2026</a> · <a href="#unb">↑ Topo</a></p>
+<p align="right"><a href="#bloco-2026-2024">↑ Bloco 2026 &amp; 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
 
 ---
 
@@ -57,14 +82,7 @@
   * Carga horária: 30 h (2 turmas).
   * **Local:** Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).
 
-<p align="right"><a href="#bloco-2026">↑ Bloco 2026</a> · <a href="#unb">↑ Topo</a></p>
-
----
-
-<a id="bloco-2025-2024"></a>
-## 2025 & 2024
-
-[[ 2025/02 ](#2025-02)] · [[ 2025/01 ](#2025-01)] · [[ 2024/02 ](#2024-02)] · [[ 2024/01 ](#2024-01)]
+<p align="right"><a href="#bloco-2026-2024">↑ Bloco 2026 &amp; 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
 
 ---
 
@@ -80,7 +98,7 @@
   * Carga horária: 30 h (3 turmas).
   * **Local:** Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).
 
-<p align="right"><a href="#bloco-2025-2024">↑ Bloco 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
+<p align="right"><a href="#bloco-2026-2024">↑ Bloco 2026 &amp; 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
 
 ---
 
@@ -96,7 +114,7 @@
   * Carga horária: 30 h (3 turmas).
   * **Local:** Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).
 
-<p align="right"><a href="#bloco-2025-2024">↑ Bloco 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
+<p align="right"><a href="#bloco-2026-2024">↑ Bloco 2026 &amp; 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
 
 ---
 
@@ -111,7 +129,7 @@
   * Carga horária: 30 h (2 turmas).
   * **Local:** Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).
 
-<p align="right"><a href="#bloco-2025-2024">↑ Bloco 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
+<p align="right"><a href="#bloco-2026-2024">↑ Bloco 2026 &amp; 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
 
 ---
 
@@ -126,7 +144,7 @@
   * Carga horária: 90 h.
   * **Local:** Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).
 
-<p align="right"><a href="#bloco-2025-2024">↑ Bloco 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
+<p align="right"><a href="#bloco-2026-2024">↑ Bloco 2026 &amp; 2025 &amp; 2024</a> · <a href="#unb">↑ Topo</a></p>
 
 ---
 
