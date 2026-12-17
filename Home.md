@@ -13,8 +13,8 @@
 
 ---
 
-### Repositórios das disciplinas ministradas pelo docente na UnB | FCTE
- (alguns em construção/reformulação):
+### Disciplinas ministradas na UnB | FCTE
+ (alguns repositórios em elaboração/reformulação):
 
  - [VMAC - Visão de Máquina e Aprendizagem Computacional](https://github.com/chaffim/VMAC)
 
