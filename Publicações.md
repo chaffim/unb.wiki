@@ -20,7 +20,10 @@
 # Produção Científica e Publicações
 
 > **Navegação Rápida:** 
-- [Capítulos de Livro](#capítulos-de-livro) • [Periódicos](#periódicos) •  [Congressos Internacionais](#congressos-internacionais)  •  [Congressos Nacionais](#congressos-nacionais)
+- [Capítulos de Livro](#capítulos-de-livro) 
+- [Periódicos](#periódicos) 
+- [Congressos Internacionais](#congressos-internacionais) 
+- [Congressos Nacionais](#congressos-nacionais)
 
 ---
 
